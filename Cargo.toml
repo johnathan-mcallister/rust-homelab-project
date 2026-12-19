@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/agent",
+    "crates/cli",
+    "crates/common",
+    "crates/discovery",
+    "crates/protocols",
+    "crates/server",
+    "crates/topology",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Rust Homelab Contributors"]
+
+[workspace.dependencies]
+homelab-common = { path = "crates/common" }
+homelab-discovery = { path = "crates/discovery" }
+homelab-protocols = { path = "crates/protocols" }
+homelab-topology = { path = "crates/topology" }
